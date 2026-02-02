@@ -29,6 +29,7 @@ public class Member {
     private Integer memberAge;
 
     @Column(nullable = false)
+    @Enumerated(EnumType.STRING)
     private Gender memberGender;
 
     @OneToMany
